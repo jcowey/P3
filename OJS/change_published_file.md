@@ -2,7 +2,7 @@
 
 Note the number of the publication (the six digits at the end of the DOI)
 
-e.g. https://journals.ub.uni-heidelberg.de/index.php/pylon/article/view/116432
+e.g. https://prop.ub.uni-heidelberg.de/journals/pylon/article/view/116432
 
 https://doi.org/10.48631/pylon.2026.9.116432
 
