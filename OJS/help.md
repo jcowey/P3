@@ -14,7 +14,7 @@ This creates the basis for a future issue
 
 # For making a scheduled article for publication in OJS
 
-For skipping submissions etc: https://docs.pkp.sfu.ca/learning-ojs/3.2/en/tools.html#importexport
+For skipping submissions etc: https://prop.ub.uni-heidelberg.de/journals/pylon/management/tools
 
 Go to
 
