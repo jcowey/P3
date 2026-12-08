@@ -113,7 +113,7 @@ Now go to
 - Import/Export
 - DataCite Export/Registration Plugin
 
-https://journals.ub.uni-heidelberg.de/index.php/pylon/management/importexport/plugin/DataciteExportPlugin
+https://prop.ub.uni-heidelberg.de/journals/pylon/management/importexport/plugin/DataciteExportPlugin
 
 Leave “Settings” untouched
 - If the system requires action, choose “The data on this form has changed. Do you wish to continue without
