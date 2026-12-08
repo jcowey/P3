@@ -62,7 +62,7 @@ Sign in.
 
 In the top right hand corner you will see your sign in name. Click on it, then click on dashboard.
 
-On the left hand side below the cover icon you will see `Issues` as the second word below the icon. Click on `Issues` and then click on `Back Issues`
+On the left hand side below the cover icon you will see `Issues` as the second word below the dark blue banner with the words `Pylon: Editions and Studies of Ancient Texts`. Click on `Issues` and then click on `Back Issues`
 
 Now go to the relevant volume and click on it. Choose the article you want to change and click on it. There you will see `Submission` and `Remove`. Click on `Submission`
 
