@@ -1,6 +1,6 @@
  # Creating a new issue (Pylon 9, Pylon 10, ...)
 
-Creating an issue: https://docs.pkp.sfu.ca/learning-ojs/en/production-publication#create-issue
+Creating an issue: https://prop.ub.uni-heidelberg.de/journals/pylon/manageIssues
 
 Go to issues
 
