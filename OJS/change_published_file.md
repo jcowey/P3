@@ -56,7 +56,7 @@ You will now have the XML file and the two PDF files which you will have to uplo
 
 Go to Pylon:
 
-https://journals.ub.uni-heidelberg.de/index.php/pylon/index
+https://prop.ub.uni-heidelberg.de/journals/pylon/index
 
 Sign in.
 
