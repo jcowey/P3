@@ -104,7 +104,7 @@ Before the galleys can be uploaded, the following steps have to be taken.
 
 When all galleys are loaded and you are ready to publish the volume, go to 
 
-https://journals.ub.uni-heidelberg.de/index.php/pylon/manageIssues#futureIssues
+https://prop.ub.uni-heidelberg.de/journals/pylon/manageIssues#future
 
 call up the volume concerned and click on the arrow to the left of the title `Vol. 9 (2026)` then choose and click on “Publish Issue”
 
