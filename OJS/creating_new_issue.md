@@ -73,6 +73,8 @@ Go to identifiers
 - check that it is correct
 - if it is correct click on "Save"
 
+- THIS SEEMS NO LONGER NECESSARY IN THE NEW SYSTEM
+
 Cf. https://www.ub.uni-heidelberg.de/service/pdf/OJS3-Handreichung.pdf (pages 16 and 17)
 
 # Loading galleys
