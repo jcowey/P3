@@ -56,7 +56,7 @@ The galleys can be prepared in advance. Click on Add galley.
 - Save
 - Choose Article Text
 - Click on cancel if not uploading immediately
-- Now do the same for PDF (the order in which these galleys are entered matters - once entered the order cannot be changed - one has to delete all and then enter again in the required order - so far the order for previous Pylon articles has always been as below)
+- Now do the same for PDF (the `order` in which these galleys are entered `matters`!! - once entered the order cannot be changed - one has to delete all and then enter again in the required order - so far the order for previous Pylon articles has always been as below)
   - HTML (choose Article Text)
   - PDF images embedded (choose Article Text)
   - PDF images appended (choose Article Text)
