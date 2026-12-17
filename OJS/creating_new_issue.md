@@ -117,20 +117,7 @@ Now go to
 
 https://prop.ub.uni-heidelberg.de/journals/pylon/management/importexport/plugin/DataciteExportPlugin
 
-Leave “Settings” untouched
-- If the system requires action, choose “The data on this form has changed. Do you wish to continue without
-saving”
-
-Go to 
-- “Articles”
-- Put a tick in all boxes of those "Not Deposited"
-
-Remove tick from 
-- “Validate XML before the export and registration.”
-
-Once this is done now
-
-Click on “Register”
+A list of articles is provided. Previously published items (further down) will have a blue 'Registered' tag to their right.  New items will have a red 'unregistered' tag. For each, click on the drop-down menu arrow to the right of the 'Unregistered' tag and select the 'Deposit DOI' option. The tag will immediately change to a blue 'Submitted' indicator, followed by 'Registered' when the registration is complete.
 
 # Publishing in stages
 
